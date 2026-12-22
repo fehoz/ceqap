@@ -41,7 +41,7 @@ status = run(["--fix", "data.sql"])
 print(status)
 ```
 
-Exit status is 0 when every statement passes, 1 when something needs attention, 2 on bad input.
+Exit status is 0 when every statement passes, 1 when something needs attention, 4 on bad input.
 
 ## Options
 
