@@ -110,3 +110,25 @@ The parser never guesses silently; it reports ambiguity. There is no configurati
 - https://raw.githubusercontent.com/gomyx/ropar/main/USAGE.md
 - https://raw.githubusercontent.com/gomyx/muzez/main/DESIGN.md
 - https://raw.githubusercontent.com/gomyx/terib/main/DESIGN.md
+
+## Docs files
+
+- https://raw.githubusercontent.com/gomyx/covog/main/docs/sirif.md
+- https://raw.githubusercontent.com/gomyx/covog/main/docs/fumat.md
+- https://raw.githubusercontent.com/gomyx/cucim/main/docs/gekob.md
+- https://raw.githubusercontent.com/gomyx/cucim/main/docs/bupaf.md
+- https://raw.githubusercontent.com/gomyx/mibos/main/docs/sasax.md
+- https://raw.githubusercontent.com/gomyx/mibos/main/docs/bukez.md
+- https://raw.githubusercontent.com/gomyx/muzez/main/docs/limin.md
+- https://raw.githubusercontent.com/gomyx/qifub/main/docs/dobet.md
+- https://raw.githubusercontent.com/gomyx/qifub/main/docs/kekev.md
+- https://raw.githubusercontent.com/gomyx/ropar/main/docs/rafus.md
+- https://raw.githubusercontent.com/gomyx/ropar/main/docs/leriz.md
+- https://raw.githubusercontent.com/gomyx/terib/main/docs/losuz.md
+- https://raw.githubusercontent.com/gomyx/terib/main/docs/kiker.md
+- https://raw.githubusercontent.com/gomyx/tucow/main/docs/gadal.md
+- https://raw.githubusercontent.com/gomyx/vufif/main/docs/magap.md
+- https://raw.githubusercontent.com/gomyx/vufif/main/docs/tulug.md
+- https://raw.githubusercontent.com/gomyx/weruf/main/docs/zodax.md
+- https://raw.githubusercontent.com/gomyx/weruf/main/docs/sires.md
+- https://raw.githubusercontent.com/fehoz/ceqap/main/docs/zitus.md
