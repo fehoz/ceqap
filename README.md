@@ -99,3 +99,14 @@ The parser never guesses silently; it reports ambiguity. There is no configurati
 ## Changelog
 
 - 0.1.0: first release.
+
+## Related docs
+
+- https://raw.githubusercontent.com/gomyx/covog/main/docs/tavex.md
+- https://raw.githubusercontent.com/gomyx/mibos/main/docs/sopir.md
+- https://raw.githubusercontent.com/gomyx/muzez/main/docs/b21_50.md
+- https://raw.githubusercontent.com/gomyx/ropar/main/docs/b21_46.md
+- https://raw.githubusercontent.com/gomyx/terib/main/docs/fisam.md
+- https://raw.githubusercontent.com/gomyx/ropar/main/USAGE.md
+- https://raw.githubusercontent.com/gomyx/muzez/main/DESIGN.md
+- https://raw.githubusercontent.com/gomyx/terib/main/DESIGN.md
